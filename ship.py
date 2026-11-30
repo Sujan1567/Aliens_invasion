@@ -1,9 +1,11 @@
 import pygame
+from pygame.sprite import Sprite
 
-class Ship:
+class Ship(Sprite):
     """Making the class for ship."""
     def __init__(self, ai_game):
         """method of ship class."""
+        super().__init__()
 
         #arranging the screen of the main into rectangle.
         self.screen = ai_game.screen

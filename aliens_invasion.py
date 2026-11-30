@@ -91,6 +91,7 @@ class Aliensinvasion:
             self.stats.reset_stats()
             self.sb.prep_score()
             self.sb.prep_level()
+            self.sb.prep_ships()
             self.game_status = True 
 
             #emptying the aliens and bullets. 
@@ -209,6 +210,7 @@ class Aliensinvasion:
         if self.stats.ship_left > 0:
             """function for collisions of the ship and aliens."""
             self.stats.ship_left -= 1
+            self.sb.prep_ships()
 
             #emptying the bullets and aliens
             self.bullets.empty()
